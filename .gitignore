@@ -1,0 +1,58 @@
+# ========= Python basics =========
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# ========= Editors / IDEs =========
+.vscode/
+.idea/
+*.code-workspace
+
+# ========= Jupyter =========
+.ipynb_checkpoints/
+
+# ========= OS junk =========
+.DS_Store
+Thumbs.db
+
+# ========= Checkpoints & logs =========
+checkpoints/
+wandb/
+runs/
+logs/
+*.pth
+*.pt
+*.ckpt
+
+# ========= Heavy data =========
+data/**
+
+# but keep lightweight metadata/configs
+!data/**/
+!data/label_map.json
+!data/*.csv
+!data/*.json
+!data/README.md
+
+# ========= Raw media =========
+videos/
+raw_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ========= Temp / archive files =========
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.log
